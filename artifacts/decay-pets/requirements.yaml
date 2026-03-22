@@ -1,0 +1,19 @@
+packages:
+  "socket.io-client": "Real-time communication for auction updates and stat decay"
+  "framer-motion": "Smooth animations for stat bars, list transitions, and page entries"
+  "date-fns": "Formatting dates and calculating time remaining for auctions"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes without style conflicts"
+  "lucide-react": "Icons for UI elements"
+
+images:
+  - path: "artifacts/decay-pets/public/images/bg-texture.png"
+    description: "Dark, grungy, textured stone wall with faint, eerie, toxic green and blood red bioluminescent moss glowing in the cracks, extremely dark atmospheric horror style, pixel art influence."
+    aspect_ratio: "16:9"
+  - path: "artifacts/decay-pets/public/images/logo-icon.png"
+    description: "A stylized, gothic pixel art skull of a beast with glowing green eyes, surrounded by subtle dark magical runes, transparent background."
+    aspect_ratio: "1:1"
+
+notes:
+  - Socket.IO connects to the same origin using io()
+  - Using generated hooks from @workspace/api-client-react
